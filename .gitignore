@@ -1,0 +1,37 @@
+# Secrets — NE JAMAIS COMMITER
+.notion_token
+**/.notion_token
+*.token
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Claude — config locale par machine
+**/.claude/settings.local.json
+
+# OS
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node / Python
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Builds & temp
+dist/
+build/
+*.log
+/tmp/
