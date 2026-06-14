@@ -1,24 +1,25 @@
 # Contexte — tonclaude
 
 ## Quoi
-Campagne de growth hacking pour **tonclaude**, projet/offre commun entre GenieFactory et Tristan ThéoTiste. Distinct de GenieFactory : ce repo et cette campagne ne couvrent que ce projet partagé.
+**tonclaude.com** : cours particuliers sur Claude pour dirigeants et cadres sup de 50 ans et plus, porté par GénieJunior. Terrain : Maisons-Laffitte et l'ouest du 78.
+
+Deux étages :
+- Court terme : activité de cours particuliers qui tourne (GénieJunior seul, puis 5 étudiants si ça valide).
+- Stratégique GF : chaque dirigeant formé devient un contact qualifié pour GenieFactory. tonclaude.com = canal d'acquisition amont de GF.
+
+Le plan complet et à jour est dans **`tonclaude-plan.md`** (racine du repo). C'est le document de référence.
 
 ## Qui
-- **Fred** (GenieFactory) — frederic@frdigital.fr
-- **Tristan ThéoTiste** — partenaire
+- **Fred** (GenieFactory) : frederic@frdigital.fr
+- **Tristan ThéoTiste** : partenaire sur la campagne growth
 
-## Objectif
-À préciser ensemble. Cadre de départ :
-- Objectif growth principal : (acquisition, activation, viralité... à trancher)
-- Cible : (à définir)
-- Canaux envisagés : (à définir)
-- Indicateur de succès : (à définir)
+## Périmètre de ce repo
+- Pilotage opérationnel de la campagne : plan (`tonclaude-plan.md`), backlog de tactiques, journal d'actions, assets.
+- Repo **isolé** de GF Brain : partageable avec un partenaire externe, aucune donnée GF confidentielle.
+- Vue de synthèse partagée : page Notion campagne dans le workspace GenieFactory.
 
-## Périmètre
-- Ce repo = pilotage opérationnel de la campagne (plan, tactiques, assets, suivi).
-- La page Notion GenieFactory = vue de synthèse / pilotage partagée avec le partenaire.
-
-## À trancher en premier
-1. Définition exacte de l'offre tonclaude.
-2. Objectif growth chiffré + horizon de temps.
-3. Répartition des rôles Fred / Tristan.
+## Où va quoi
+- Plan maître : `tonclaude-plan.md`
+- Backlog de tactiques à trier : `campagne/backlog.md`
+- Suivi des actions et résultats : `campagne/journal.md`
+- Visuels, copies, créas : `assets/`

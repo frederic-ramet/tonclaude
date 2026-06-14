@@ -13,11 +13,11 @@ On travaille comme en Cowork à deux : un dossier local commun, synchronisé via
 ```
 tonclaude/
 ├── README.md          ← ce fichier
+├── tonclaude-plan.md  ← PLAN MAÎTRE de la campagne (doc de référence)
 ├── CONTEXTE.md        ← contexte projet : qui, quoi, objectif
 ├── CLAUDE.md          ← instructions pour Cowork sur ce repo
 ├── campagne/
-│   ├── plan.md        ← plan de campagne growth
-│   ├── backlog.md     ← backlog de tactiques / idées
+│   ├── backlog.md     ← backlog de tactiques / idées à trier
 │   └── journal.md     ← log des actions et résultats
 └── assets/            ← créas, copies, visuels
 ```
